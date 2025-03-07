@@ -1,6 +1,7 @@
 # JedgeBot Wiki
 
 ## Table of Contents
+
 1. [[Project Overview](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#project-overview)](#project-overview)
    - [[What is JedgeBot?](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#what-is-jedgebot)](#what-is-jedgebot)
    - [[Vision & Goals](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#vision--goals)](#vision--goals)
