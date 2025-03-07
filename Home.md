@@ -1,28 +1,5 @@
 # JedgeBot Wiki
 
-## Table of Contents
-
-1. [[Project Overview](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#project-overview)](#project-overview)
-   - [[What is JedgeBot?](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#what-is-jedgebot)](#what-is-jedgebot)
-   - [[Vision & Goals](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#vision--goals)](#vision--goals)
-   - [[Target Audience](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#target-audience)](#target-audience)
-2. [[Development Roadmap](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#development-roadmap)](#development-roadmap)
-   - [[Phase 1: Core Trading System](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#phase-1-core-trading-system)](#phase-1-core-trading-system)
-   - [[Phase 2: Strategy Development & UI](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#phase-2-strategy-development--ui)](#phase-2-strategy-development--ui)
-   - [[Phase 3: Backtesting & Analytics](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#phase-3-backtesting--analytics)](#phase-3-backtesting--analytics)
-   - [[Phase 4: Scaling & Monetization](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#phase-4-scaling--monetization)](#phase-4-scaling--monetization)
-3. [[Technical Documentation](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#technical-documentation)](#technical-documentation)
-   - [[System Architecture](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#system-architecture)](#system-architecture)
-   - [[Broker Integrations](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#broker-integrations)](#broker-integrations)
-   - [[Market Data & Storage](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#market-data--storage)](#market-data--storage)
-   - [[Strategy Execution Model](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#strategy-execution-model)](#strategy-execution-model)
-4. [[Business & Growth Strategy](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#business--growth-strategy)](#business--growth-strategy)
-   - [[Monetization Models](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#monetization-models)](#monetization-models)
-   - [[Marketing & Community Building](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#marketing--community-building)](#marketing--community-building)
-   - [[Competitor Research](https://chatgpt.com/c/67cb6607-dbb0-800a-bf45-659430105212#competitor-research)](#competitor-research)
-
----
-
 ## Project Overview
 
 ### What is JedgeBot?
